@@ -1,43 +1,84 @@
 <div align="center">
-  <img src="ghost-avatar.jpg" alt="DARK PHANTOM — spectral ghost" width="200" />
-  <h1>DARK PHANTOM</h1>
-  <p><strong>CYBER INTELLIGENCE</strong></p>
-  <p>Software Engineering · Offensive Security · Artificial Intelligence</p>
-  <p><em>Learn. Build. Secure. Evolve.</em></p>
+  <sub>━━━━━━━━━━ ◈ ━━━━━━━━━━</sub><br>
+  <sub>RESEARCH DIVISION // PERSONNEL FILE</sub><br><br>
+  <img src="./ghost-portrait.webp" width="220" alt="Ghost — skull mask portrait from Call of Duty"><br><br>
+  <strong>𝕯𝖆𝖗𝖐 𝕻𝖍𝖆𝖓𝖙𝖔𝖒</strong><br>
+  <sub>C Y B E R &nbsp; — &nbsp; I N T E L L I G E N C E</sub><br><br>
+  <sub>─────── † ───────</sub><br>
+  <em>In silence, we build. In shadows, we learn.</em><br><br>
+  <img src="./ornament.svg" width="640" alt="">
 </div>
 
----
+### `[ 001 ]` — PERSONNEL DOSSIER
 
-### 01 // About me
+| FIELD | RECORD |
+| :--- | :--- |
+| CALLSIGN | DARK PHANTOM |
+| DIVISION | Cybersecurity Research & Development |
+| FORMATION | Software Engineering Student |
+| SPECIALIZATION | Offensive Security — in training |
+| STATUS | Active learning |
 
-Software Engineering student building practical skills in cybersecurity, secure software development and artificial intelligence. My focus is authorized security research, ethical hacking and learning through hands-on projects.
+Independent student focused on secure software engineering, authorized security research and artificial intelligence.
 
-Estudante de Engenharia de Software, desenvolvendo conhecimentos práticos em cibersegurança, desenvolvimento seguro e inteligência artificial. Meu foco é pesquisa de segurança autorizada e aprendizado na prática.
+<details>
+<summary>PT-BR // Perfil profissional</summary>
 
-### 02 // Technologies in study
+Estudante de Engenharia de Software, desenvolvendo conhecimentos em segurança ofensiva, segurança de aplicações e inteligência artificial por meio de estudos e projetos práticos. Pesquisa de segurança exclusivamente em ambientes autorizados.
 
-![Python](https://img.shields.io/badge/Python-101820?style=flat-square&logo=python&logoColor=81e6c9)
-![Linux](https://img.shields.io/badge/Linux-101820?style=flat-square&logo=linux&logoColor=81e6c9)
-![Git](https://img.shields.io/badge/Git-101820?style=flat-square&logo=git&logoColor=81e6c9)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-101820?style=flat-square&logo=burpsuite&logoColor=81e6c9)
-![OWASP](https://img.shields.io/badge/OWASP-101820?style=flat-square&logo=owasp&logoColor=81e6c9)
-![AI and RAG](https://img.shields.io/badge/AI%20%2F%20RAG-101820?style=flat-square&logoColor=81e6c9)
+</details>
 
-### 03 // Featured project
+<div align="center"><img src="./ornament.svg" width="640" alt=""></div>
 
-**[GHOST — Cybersecurity Knowledge Engine](https://github.com/SecRenato/GHOST)**
+### `[ 002 ]` — TRAINING DIVISION
 
-An independent project in early development, focused on document retrieval and future AI-assisted knowledge workflows for authorized security research.
+> **CURRENT FIELD OF STUDY**
 
-Projeto independente em fase inicial, voltado à recuperação de conhecimento técnico e futuras integrações com IA para pesquisas de segurança autorizadas.
+- ⟐ Offensive Security & Penetration Testing
+- ⟐ Web Application Security & Bug Bounty
+- ⟐ Software Engineering & Secure Development
+- ⟐ Computer Networks & OSINT
+- ⟐ Artificial Intelligence & Knowledge Retrieval
 
-### 04 // Current focus
+<div align="center"><img src="./ornament.svg" width="640" alt=""></div>
 
-- Web application security and HTTP fundamentals
-- Python and secure software engineering
-- Bug Bounty methodology and responsible disclosure
-- Knowledge retrieval, RAG and agent integrations (planned studies)
+### `[ 003 ]` — PROJECT ARCHIVES
 
----
+| OPERATION | STATUS |
+| :--- | :--- |
+| [**G H O S T**](https://github.com/SecRenato/GHOST) | `IN DEVELOPMENT` |
+| FIRST BOUNTY | `LEARNING & RESEARCH` |
 
-<div align="center"><sub>DARK PHANTOM · RESEARCH & DEVELOPMENT · BRAZIL</sub></div>
+**GHOST // Cybersecurity Knowledge Engine**
+
+An independent software project focused on technical knowledge retrieval and future AI-assisted workflows for authorized security research. Currently in early development.
+
+[ ` ACCESS PROJECT FILES → ` ](https://github.com/SecRenato/GHOST)
+
+<div align="center"><img src="./ornament.svg" width="640" alt=""></div>
+
+### `[ 004 ]` — TECHNICAL ARSENAL
+
+<sub>TOOLS & TECHNOLOGIES IN STUDY</sub>
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/PYTHON-202420?style=for-the-badge&logo=python&logoColor=B4BBAA)
+![Linux](https://img.shields.io/badge/LINUX-202420?style=for-the-badge&logo=linux&logoColor=B4BBAA)
+![Git](https://img.shields.io/badge/GIT-202420?style=for-the-badge&logo=git&logoColor=B4BBAA)
+![Burp Suite](https://img.shields.io/badge/BURP_SUITE-202420?style=for-the-badge&logo=burpsuite&logoColor=B4BBAA)
+
+![OWASP](https://img.shields.io/badge/OWASP-202420?style=for-the-badge&logo=owasp&logoColor=B4BBAA)
+![Networking](https://img.shields.io/badge/NETWORKING-202420?style=for-the-badge)
+![AI & RAG](https://img.shields.io/badge/AI_%2F_RAG-202420?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-202420?style=for-the-badge)
+
+</div>
+
+<div align="center">
+  <img src="./ornament.svg" width="640" alt=""><br><br>
+  <sub>KNOWLEDGE. DISCIPLINE. PRECISION.</sub><br>
+  <sub>━━━━━━━━━━ ◈ ━━━━━━━━━━</sub><br>
+  <sub>END OF TRANSMISSION</sub><br>
+  <sub>Independent portfolio · Brazil · Fictional dossier aesthetic</sub>
+</div>
